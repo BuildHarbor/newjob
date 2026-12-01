@@ -18,7 +18,7 @@
   "dependencies": {
     "@mlc-ai/web-llm": "^0.2.86",
     "cheerio": "^1.2.0",
-    "image-size": "^2.0.4",
+    "image-size": "^2.2.0",
     "ipaddr.js": "^2.5.0",
     "mammoth": "^1.10.0",
     "pdfjs-dist": "^6.4.299",
