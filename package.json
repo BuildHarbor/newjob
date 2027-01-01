@@ -21,7 +21,7 @@
     "image-size": "^2.0.4",
     "ipaddr.js": "^2.5.0",
     "mammoth": "^1.10.0",
-    "pdfjs-dist": "^6.4.299",
+    "pdfjs-dist": "^6.5.438",
     "pptxgenjs": "^4.0.0"
   },
   "devDependencies": {
